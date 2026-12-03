@@ -19,7 +19,7 @@ Rule: a row or tool comes out of its comment only when the evidence is in a repo
 
 **Entry-level Security Analyst** · Incident response · Linux and network defense
 
-M.S. Cybersecurity, University of North Texas (GPA 4.00) · Graduating December 2026 · Texas, USA
+M.S. Cybersecurity, University of North Texas (GPA 4.00) · December 2026 · Texas, USA
 
 <a href="ADD-LINKEDIN-URL"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="mailto:ADD-EMAIL"><img src="https://img.shields.io/badge/Email-111827?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
@@ -83,7 +83,7 @@ Every write-up in [soc-incident-writeups](https://github.com/AashitV/soc-inciden
 
 ---
 
-<details>
+<details open>
 <summary><b>Toolbox</b></summary>
 
 <br>
